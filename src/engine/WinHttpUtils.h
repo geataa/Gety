@@ -25,7 +25,7 @@ public:
     static constexpr const wchar_t* kBrowserUserAgent =
         L"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36";
     static constexpr const wchar_t* kClientUserAgent =
-        L"Gety/1.1.0 (Windows; Win64; x64)";
+        L"Gety/1.1.1 (Windows; Win64; x64)";
 
     /**
      * Creates a hardened WinHTTP session configured with modern TLS (1.2/1.3),
